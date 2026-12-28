@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tileGrad" x1="720" y1="140" x2="240" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F8FB"/>
+      <stop offset="100%" stop-color="#E9EEF5"/>
+    </linearGradient>
+    <linearGradient id="cardBack" x1="232" y1="232" x2="612" y2="612" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4DCE7"/>
+      <stop offset="55%" stop-color="#B0BDCE"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="cardFront" x1="386" y1="386" x2="792" y2="792" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="tileShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="26" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="frontShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#1D4ED8" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <path
+    d="M 512 100
+       C 742 100 818 100 871 153
+       C 924 206 924 282 924 512
+       C 924 742 924 818 871 871
+       C 818 924 742 924 512 924
+       C 282 924 206 924 153 871
+       C 100 818 100 742 100 512
+       C 100 282 100 206 153 153
+       C 206 100 282 100 512 100 Z"
+    fill="url(#tileGrad)"
+    stroke="#CBD5E1"
+    stroke-opacity="0.5"
+    stroke-width="2"
+    filter="url(#tileShadow)"
+  />
+  <rect x="232" y="232" width="380" height="380" rx="92" fill="url(#cardBack)"/>
+  <rect x="386" y="386" width="406" height="406" rx="98" fill="url(#cardFront)" filter="url(#frontShadow)"/>
+  <path d="M514 592 L568 646 L672 532" fill="none" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
